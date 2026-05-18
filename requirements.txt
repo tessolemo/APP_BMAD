@@ -1,0 +1,6 @@
+# Story 1.1 — Django 5.2.14 + MySQL (utf8mb4)
+# Pilote par défaut : PyMySQL (sans compilation, pratique sous Windows).
+# mysqlclient (optionnel, prod) : pip install mysqlclient puis retirer pymysql dans manage.py / wsgi / asgi.
+Django==5.2.14
+PyMySQL==1.1.1
+python-dotenv==1.0.1

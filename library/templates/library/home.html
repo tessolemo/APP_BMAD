@@ -1,0 +1,16 @@
+{% extends "library/base.html" %}
+
+{% block title %}Accueil - Bibliothèque{% endblock %}
+
+{% block content %}
+<div class="row">
+    <div class="col-12">
+        <div class="alert alert-success">
+            <h4 class="alert-heading">Bienvenue, {{ user.username }} !</h4>
+            <p>Vous êtes connecté à la bibliothèque.</p>
+            <hr>
+            <p class="mb-0">Le catalogue des livres sera disponible dans les stories futures.</p>
+        </div>
+    </div>
+</div>
+{% endblock %}

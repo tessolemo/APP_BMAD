@@ -1,0 +1,149 @@
+{
+  "prd_name": "Bibliothèque personnelle (APP_BMAD)",
+  "prd_path": "c:/Users/LENOVO/Desktop/APP_BMAD/_bmad-output/planning-artifacts/prds/prd-APP_BMAD-2026-05-14/prd.md",
+  "checklist_path": ".agents/skills/bmad-prd/assets/prd-validation-checklist.md",
+  "timestamp": "2026-05-14T12:00:00",
+  "overall_synthesis": "Le PRD est solide pour un MVP pédagogique : périmètre clair, non-objectifs balisés, parcours UJ et FR numérotés, contre-métriques au §7. Les principaux risques sont la discipline « capacités vs implémentation » (MySQL/Django encore dans le corps du PRD) et l’intégrité des balises d’hypothèses, qui ne respectent pas le format attendu pour l’index.",
+  "findings": [
+    {
+      "id": "Q-1",
+      "category": "Quality",
+      "title": "Information density",
+      "status": "pass",
+      "severity": "low",
+      "location": "§0–§9, document entier",
+      "note": "Ton direct, peu de remplissage ; le §0 cadrage document est utile pour l’aval."
+    },
+    {
+      "id": "Q-2",
+      "category": "Quality",
+      "title": "Measurability",
+      "status": "warn",
+      "severity": "low",
+      "location": "§7 Mesures de succès, secondaire « Lisibilité du code »",
+      "note": "T1–T3 et FR-9 sont testables. « Compréhensibles » reste subjectif (déjà qualifié de qualitatif) ; les contre-métriques sont bien nommées pour les métriques principales.",
+      "suggested_fix": "Optionnel : lier la lisibilité à un critère vérifiable (ex. revue checklist, couverture de tests minimale) ou l’expliciter comme objectif d’apprentissage non bloquant MVP."
+    },
+    {
+      "id": "Q-3",
+      "category": "Quality",
+      "title": "Traceability",
+      "status": "warn",
+      "severity": "low",
+      "location": "§4 — FR-6 à FR-9",
+      "note": "FR-1 à FR-5 citent explicitement UJ-1…UJ-4. FR-6 à FR-9 ne renvoient pas en ligne à UJ-2/UJ-3/UJ-5 alors que le lecteur aval pourrait en avoir besoin.",
+      "suggested_fix": "Ajouter les références UJ entre parenthèses sur FR-6 (UJ-2/UJ-3), FR-7 à FR-9 (UJ-5)."
+    },
+    {
+      "id": "Q-4",
+      "category": "Quality",
+      "title": "Vision and JTBDs concrete",
+      "status": "pass",
+      "severity": "low",
+      "location": "§1 Vision, §2.2 JTBD",
+      "note": "Vision non générique (source de vérité + exercice pédagogique borné). JTBD ancrés sur l’apprenant et le MVP court."
+    },
+    {
+      "id": "Q-5",
+      "category": "Quality",
+      "title": "Non-Goals explicit",
+      "status": "pass",
+      "severity": "low",
+      "location": "§5 Non-objectifs",
+      "note": "Section dédiée avec balises [NON-GOAL for MVP] et [v2 — out of MVP] ; complète les non-utilisateurs §2.3."
+    },
+    {
+      "id": "Q-6",
+      "category": "Quality",
+      "title": "Dual-audience and self-contained",
+      "status": "pass",
+      "severity": "low",
+      "location": "Structure §0–§9",
+      "note": "Sections lisibles isolément ; renvois au glossaire et addendum cohérents."
+    },
+    {
+      "id": "D-1",
+      "category": "Discipline",
+      "title": "Capabilities, not implementation",
+      "status": "warn",
+      "severity": "medium",
+      "location": "§3 entrée MVP ; §4.2 NFR MySQL ; §6.1 périmètre",
+      "note": "Le PRD prescrit Django et MySQL dans le glossaire (MVP), une NFR « persistent en base MySQL » sous les FR, et rappelle la stack en §6.1 — au-delà du renvoi addendum, cela mélange encore le « comment » avec les capacités.",
+      "suggested_fix": "Garder « persistance durable » ou « persistance en base » dans les FR/NFR du PRD ; concentrer Django/MySQL dans addendum + une ligne de contexte brève si nécessaire pour l’alignement brief."
+    },
+    {
+      "id": "D-2",
+      "category": "Discipline",
+      "title": "Input fidelity",
+      "status": "pass",
+      "severity": "low",
+      "location": "Alignement decision-log PRD-002 à PRD-005 vs prd.md §4–§7",
+      "note": "Les décisions du journal (interface serveur, champs de recherche, jeux de test) sont reflétées ; les zones non tranchées du brief sont en Questions ouvertes §8."
+    },
+    {
+      "id": "D-3",
+      "category": "Discipline",
+      "title": "Personas grounded",
+      "status": "pass",
+      "severity": "low",
+      "location": "§2.1 persona [ILLUSTRATIVE]",
+      "note": "Marquage explicite ; le persona justifie périmètre MVP et champs."
+    },
+    {
+      "id": "D-4",
+      "category": "Discipline",
+      "title": "No innovation theater",
+      "status": "pass",
+      "severity": "low",
+      "location": "§1 dernière phrase",
+      "note": "Pas de différenciation marché inventée ; valeur méthodologique assumée."
+    },
+    {
+      "id": "S-1",
+      "category": "Structural integrity",
+      "title": "Glossary integrity",
+      "status": "warn",
+      "severity": "low",
+      "location": "§2.4 UJ-1…UJ-5 ; §2.2 « année »",
+      "note": "Les acronymes **UJ** (parcours) ne sont pas définis dans le §3. « Année » en JTBD vs « année de publication » au glossaire : léger décalage terminologique.",
+      "suggested_fix": "Ajouter une entrée Glossaire pour UJ (parcours utilisateur clé) et harmoniser le libellé du champ dans les JTBD."
+    },
+    {
+      "id": "S-2",
+      "category": "Structural integrity",
+      "title": "ID continuity",
+      "status": "pass",
+      "severity": "low",
+      "location": "UJ-1…UJ-5 ; FR-1…FR-9",
+      "note": "Numérotation continue et références UJ↔FR cohérentes là où présentes."
+    },
+    {
+      "id": "S-3",
+      "category": "Structural integrity",
+      "title": "Assumptions Index",
+      "status": "fail",
+      "severity": "medium",
+      "location": "§4.2 lignes ~68–75 (FR-5, validation année) ; §9",
+      "note": "Les marqueurs inline utilisent la forme ``[ASSUMPTION:]`` vide puis le texte hors balise, au lieu de ``[ASSUMPTION: …]`` sur une seule balise. L’index §9 paraphrase mais la traçabilité machine/humaine « inline ↔ index » est rompue par le format.",
+      "suggested_fix": "Réécrire chaque hypothèse en une balise unique complète ; aligner libellés mot pour mot entre §4 et §9."
+    },
+    {
+      "id": "S-4",
+      "category": "Structural integrity",
+      "title": "Open-items density",
+      "status": "pass",
+      "severity": "low",
+      "location": "§8 (3 questions) + §9 (3 hypothèses)",
+      "note": "Densité raisonnable pour un MVP d’apprentissage ; rien d’explosif."
+    },
+    {
+      "id": "STK-1",
+      "category": "Stakes-gated",
+      "title": "Required sections",
+      "status": "pass",
+      "severity": "low",
+      "location": "Structure globale",
+      "note": "Pour des enjeux pédagogiques/modérés : vision, utilisateurs, glossaire, capacités, hors-scope, périmètre, succès, questions, hypothèses — suffisant."
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+# generated: 2026-05-14
+# last_updated: 2026-05-14
+# project: APP_BMAD
+# project_key: NOKEY
+# tracking_system: file-system
+# story_location: _bmad-output/implementation-artifacts
+
+# STATUS DEFINITIONS:
+# ==================
+# Epic Status:
+#   - backlog: Epic not yet started
+#   - in-progress: Epic actively being worked on
+#   - done: All stories in epic completed
+#
+# Story Status:
+#   - backlog: Story only exists in epic file
+#   - ready-for-dev: Story file created in stories folder
+#   - in-progress: Developer actively working on implementation
+#   - review: Ready for code review (via Dev's code-review workflow)
+#   - done: Story completed
+#
+# Retrospective Status:
+#   - optional: Can be completed but not required
+#   - done: Retrospective has been completed
+
+generated: "2026-05-14"
+last_updated: "2026-05-18"
+project: APP_BMAD
+project_key: NOKEY
+tracking_system: file-system
+story_location: _bmad-output/implementation-artifacts
+
+development_status:
+  epic-1: in-progress
+  1-1-initialiser-le-projet-django-et-la-connexion-mysql: review
+  1-2-creer-le-modele-book-et-les-migrations-initiales: review
+  1-3-activer-l-authentification-django-et-le-squelette-ui-bootstrap: review
+  1-4-afficher-le-catalogue-des-livres-liste: review
+  epic-1-retrospective: optional
+  epic-2: in-progress
+  2-1-ajouter-un-nouveau-livre: review
+  2-2-modifier-un-livre-existant: review
+  2-3-supprimer-un-livre-avec-confirmation: review
+  epic-2-retrospective: optional
+  epic-3: in-progress
+  3-1-rechercher-des-livres-et-gerer-l-absence-de-resultats: review
+  epic-3-retrospective: optional
